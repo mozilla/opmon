@@ -50,7 +50,7 @@ jobs:
       run: docker build . -t opmon
     - name: Push the Docker image to GAR
       if: github.ref == 'refs/heads/main'
-      uses: mozilla-it/deploy-actions/docker-push@v3
+      uses: mozilla/deploy-actions/docker-push@v3
       with:
         project_id: moz-fx-data-experiments
         local_image: opmon
